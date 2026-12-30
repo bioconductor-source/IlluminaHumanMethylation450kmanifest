@@ -1,0 +1,8 @@
+{
+  "filename": "IlluminaHumanMethylation450kmanifest_0.4.0.tar.gz",
+  "maintainer": "Kasper Daniel Hansen <khansen@jhsph.edu>",
+  "package": "IlluminaHumanMethylation450kmanifest",
+  "source_ver": "src/contrib/IlluminaHumanMethylation450kmanifest_0.4.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/IlluminaHumanMethylation450kmanifest_0.4.0.tar.gz",
+  "version": "0.4.0"
+}
